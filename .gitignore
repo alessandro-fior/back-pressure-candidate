@@ -1,0 +1,7 @@
+.gradle/
+.gradle-user-home/
+.tooling/
+.pulumi-home-docker/
+build/
+*.tar.gz
+.idea/
